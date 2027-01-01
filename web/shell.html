@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 VERHILLE Arnaud — Licence GPL3 -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>LibrExAO</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f7f7f5; font-family: sans-serif; }
+  #canvas { display: block; width: 100vw; height: 100vh; outline: none; }
+  #attente { position: absolute; top: 45%; width: 100%; text-align: center; color: #555; }
+</style>
+</head>
+<body>
+<div id="attente">Chargement de LibrExAO…</div>
+<canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+<script>
+  var Module = {
+    canvas: document.getElementById('canvas'),
+    onRuntimeInitialized: function() { document.getElementById('attente').remove(); },
+    print: function(t) { console.log(t); },
+    printErr: function(t) { console.warn(t); }
+  };
+  // leaving the page would lose unsaved measurements
+  window.addEventListener('beforeunload', function(e) { e.preventDefault(); e.returnValue = ''; });
+</script>
+{{{ SCRIPT }}}
+</body>
+</html>

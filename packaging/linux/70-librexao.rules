@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 VERHILLE Arnaud — Licence GPL3
+# Access to the measuring devices for the person sitting at the computer,
+# without belonging to a group nor running LibrExAO as root.
+#   sudo cp 70-librexao.rules /etc/udev/rules.d/ && sudo udevadm control --reload
+# then unplug the device and plug it again. Number below 73: "uaccess" is
+# applied by 73-seat-late.rules.
+
+# Vernier Go Direct sensors
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="08f7", ATTRS{idProduct}=="0010", TAG+="uaccess"
+
+# Boards: Arduino, Espressif, and the CH340, CP210x and FTDI serial bridges
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2a03", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="303a", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", TAG+="uaccess"

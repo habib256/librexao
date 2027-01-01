@@ -1,0 +1,19 @@
+# Images carried by LibrExAO. Written by firmware/build_firmware.sh, read by
+# cmake/EmbedFirmware.cmake. One segment a line: board, protocol, address, file.
+uno stk500v1 0x0 uno.bin
+nano stk500v1 0x0 nano.bin
+mega2560 stk500v2 0x0 mega2560.bin
+leonardo avr109 0x0 leonardo.bin
+micro avr109 0x0 micro.bin
+esp32 esprom 0x1000 esp32-bootloader.bin
+esp32 esprom 0x8000 esp32-partitions.bin
+esp32 esprom 0xe000 esp32-boot_app0.bin
+esp32 esprom 0x10000 esp32-app.bin
+esp32s3 esprom 0x0 esp32s3-bootloader.bin
+esp32s3 esprom 0x8000 esp32s3-partitions.bin
+esp32s3 esprom 0xe000 esp32-boot_app0.bin
+esp32s3 esprom 0x10000 esp32s3-app.bin
+esp32c3 esprom 0x0 esp32c3-bootloader.bin
+esp32c3 esprom 0x8000 esp32c3-partitions.bin
+esp32c3 esprom 0xe000 esp32-boot_app0.bin
+esp32c3 esprom 0x10000 esp32c3-app.bin
