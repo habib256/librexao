@@ -161,12 +161,16 @@ essayés. Ce qui a été exécuté par ailleurs :
   d'après les mêmes sources que le programme, y compris le débranchement en
   cours de mesure et le refus d'une commande par le capteur.
 - Windows : le programme se compile (MinGW-w64, depuis macOS) mais n'a jamais
-  été lancé. Version navigateur : compilée.
+  été lancé. Version navigateur : publiée sur GitHub Pages et
+  affichée dans Chrome ; ni une acquisition ni le port série n'y ont été essayés.
+- Linux (Ubuntu, intégration continue de GitHub) : compilation et tests réussis ;
+  l'interface n'y a pas été lancée et aucune carte n'y a été branchée.
 
 **Non essayés** : la remise à zéro par les lignes DTR/RTS et les adaptateurs
 USB-série réels ailleurs que sur l'Arduino Uno, le débranchement d'une carte en cours de mesure
-(simulé seulement, sur un pseudo-terminal de macOS), le Wi-Fi, les entrées
-analogiques ; Linux ; le compilateur MSVC ; les fichiers réels exportés par les logiciels Vernier, PASCO
+(simulé seulement, sur un pseudo-terminal de macOS), le Wi-Fi, l'exactitude des entrées
+analogiques (lues sur l'Uno, mais sans tension connue) ; l'interface et le matériel sous Linux ;
+le compilateur MSVC ; les fichiers réels exportés par les logiciels Vernier, PASCO
 ou français ; la lecture de fichiers `.rw3` comportant plusieurs pages ou des
 paramètres (le format n'est pas publié ; le lecteur suit la structure observée
 dans des fichiers réels, et l'écriture `.rw3` n'a pas été relue par le logiciel
